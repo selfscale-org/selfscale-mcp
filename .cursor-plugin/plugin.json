@@ -1,0 +1,21 @@
+{
+  "name": "selfscale",
+  "description": "Connect Cursor to your SelfScale workspace to work with your voice, brand, analytics, trends and drafts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SelfScale, Inc.",
+    "email": "support@selfscale.app"
+  },
+  "homepage": "https://selfscale.app/?utm_source=cursor_marketplace&utm_medium=directory&utm_campaign=mcp_listings",
+  "repository": "https://github.com/selfscale-org/selfscale-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "selfscale",
+    "analytics",
+    "content",
+    "social",
+    "marketing"
+  ],
+  "logo": "assets/logo.png"
+}
