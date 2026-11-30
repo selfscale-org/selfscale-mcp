@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "selfscale",
+  "version": "1.0.0",
+  "description": "Connect Cursor to your SelfScale workspace to work with your voice, brand, analytics, trends and drafts.",
+  "author": {
+    "name": "SelfScale, Inc.",
+    "email": "support@selfscale.app",
+    "url": "https://selfscale.app"
+  },
+  "homepage": "https://selfscale.app/?utm_source=cursor_marketplace&utm_medium=directory&utm_campaign=mcp_listings",
+  "repository": "https://github.com/selfscale-org/selfscale-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "selfscale",
+    "analytics",
+    "content",
+    "social",
+    "marketing"
+  ]
+}
